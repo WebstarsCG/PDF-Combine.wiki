@@ -1,4 +1,4 @@
-# PDF-Composite wiki!
+# PDF::Composite wiki!
 
 ## Minimal Sample
 ```perl 
