@@ -35,9 +35,9 @@
 ## Methods
 ### Object Initiation 
 ```perl
- # include lib
-        use PDF::Composite;        
+# include lib
+use PDF::Composite;        
         
-        # object instance with configuration                             
-        my $d = new PDF::Composite();
+# object instance with configuration                             
+my $d = new PDF::Composite();
 ```
